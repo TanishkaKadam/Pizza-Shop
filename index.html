@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza App - Delicious Pizza Delivered to Your Door</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" fill="#FF6B35"/>
+                        <path d="M20 8C15 8 11 12 11 17C11 22 15 26 20 26C25 26 29 22 29 17C29 12 25 8 20 8Z" fill="white"/>
+                        <circle cx="16" cy="15" r="1.5" fill="#FF6B35"/>
+                        <circle cx="20" cy="14" r="1.5" fill="#FF6B35"/>
+                        <circle cx="24" cy="15" r="1.5" fill="#FF6B35"/>
+                        <circle cx="18" cy="18" r="1.5" fill="#FF6B35"/>
+                        <circle cx="22" cy="18" r="1.5" fill="#FF6B35"/>
+                    </svg>
+                    <span class="logo-text">PizzaApp</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="btn-primary nav-cta">Order Now</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="highlight">Delicious</span> Pizza<br>
+                        Delivered to Your Door
+                    </h1>
+                    <p class="hero-subtitle">
+                        Experience the taste of authentic Italian pizza made with fresh ingredients and delivered hot to your doorstep in minutes.
+                    </p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary btn-large">Order Now</button>
+                        <button class="btn-secondary btn-large">View Menu</button>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4.8★</div>
+                            <div class="stat-label">Average Rating</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">30min</div>
+                            <div class="stat-label">Delivery Time</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="pizza-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&q=80" alt="Delicious Pizza" class="pizza-main" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'800\' height=\'600\'%3E%3Crect fill=\'%23FF6B35\' width=\'800\' height=\'600\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'48\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza Image%3C/text%3E%3C/svg%3E'">
+                        <div class="floating-badge badge-1">
+                            <span>🔥 Hot</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <span>⭐ 4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">We bring you the best pizza experience</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" fill="#FFF4E6"/>
+                            <path d="M24 12V24L30 30" stroke="#FF6B35" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Fast Delivery</h3>
+                    <p class="feature-description">Get your pizza delivered in 30 minutes or less, guaranteed fresh and hot.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" fill="#FFF4E6"/>
+                            <path d="M24 16L28 24L32 20L24 32L16 20L20 24L24 16Z" fill="#FF6B35"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Fresh Ingredients</h3>
+                    <p class="feature-description">Only the finest, freshest ingredients sourced daily from local suppliers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" fill="#FFF4E6"/>
+                            <path d="M24 18C20.7 18 18 20.7 18 24C18 27.3 20.7 30 24 30C27.3 30 30 27.3 30 24C30 20.7 27.3 18 24 18Z" fill="#FF6B35"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Best Price</h3>
+                    <p class="feature-description">Affordable prices without compromising on quality and taste.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="20" fill="#FFF4E6"/>
+                            <path d="M24 14L26 20L32 22L26 24L24 30L22 24L16 22L22 20L24 14Z" fill="#FF6B35"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">24/7 Service</h3>
+                    <p class="feature-description">Order anytime, day or night. We're always here to serve you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Choose from our delicious selection</p>
+            </div>
+            <div class="menu-categories">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Classic</button>
+                <button class="category-btn">Specialty</button>
+                <button class="category-btn">Vegetarian</button>
+                <button class="category-btn">Premium</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80" alt="Margherita Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                        <div class="menu-badge">Popular</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Margherita</h3>
+                        <p class="menu-item-description">Fresh mozzarella, tomato sauce, and basil</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$12.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Pepperoni Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                        <div class="menu-badge">Hot</div>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Pepperoni</h3>
+                        <p class="menu-item-description">Classic pepperoni with mozzarella cheese</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$14.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400&q=80" alt="BBQ Chicken Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">BBQ Chicken</h3>
+                        <p class="menu-item-description">Grilled chicken, BBQ sauce, red onions</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$16.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&q=80" alt="Vegetarian Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Vegetarian</h3>
+                        <p class="menu-item-description">Bell peppers, mushrooms, olives, onions</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$13.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&q=80" alt="Hawaiian Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Hawaiian</h3>
+                        <p class="menu-item-description">Ham, pineapple, mozzarella cheese</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$15.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=400&q=80" alt="Supreme Pizza" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'400\' height=\'300\'%3E%3Crect fill=\'%23FF6B35\' width=\'400\' height=\'300\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'24\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EPizza%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3 class="menu-item-name">Supreme</h3>
+                        <p class="menu-item-description">Pepperoni, sausage, peppers, mushrooms</p>
+                        <div class="menu-item-footer">
+                            <span class="menu-item-price">$17.99</span>
+                            <button class="btn-add">+ Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="About Us" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'600\' height=\'400\'%3E%3Crect fill=\'%23FF6B35\' width=\'600\' height=\'400\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'36\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EAbout Us%3C/text%3E%3C/svg%3E'">
+                    <div class="about-badge">
+                        <div class="badge-content">
+                            <div class="badge-number">10+</div>
+                            <div class="badge-text">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Our Pizza</h2>
+                    <p class="about-description">
+                        We've been crafting delicious pizzas for over a decade, using traditional Italian recipes combined with modern techniques. Our passion for quality ingredients and authentic flavors has made us a favorite among pizza lovers.
+                    </p>
+                    <p class="about-description">
+                        Every pizza is made fresh to order, using our signature dough that's prepared daily, premium cheeses, and the finest toppings. We believe that great pizza starts with great ingredients, and that's why we source only the best.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 6L9 17L4 12" stroke="#FF6B35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>100% Fresh Ingredients</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 6L9 17L4 12" stroke="#FF6B35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Handmade Daily</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 6L9 17L4 12" stroke="#FF6B35" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>Family Recipe</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Real reviews from real customers</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"The best pizza I've ever had! Fast delivery and amazing taste. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Sarah Johnson" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'150\' height=\'150\'%3E%3Ccircle cx=\'75\' cy=\'75\' r=\'75\' fill=\'%23FF6B35\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'20\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EUser%3C/text%3E%3C/svg%3E'">
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Sarah Johnson</div>
+                            <div class="author-role">Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Always fresh, always delicious. This is my go-to pizza place every Friday night!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://i.pravatar.cc/150?img=2" alt="Mike Chen" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'150\' height=\'150\'%3E%3Ccircle cx=\'75\' cy=\'75\' r=\'75\' fill=\'%23FF6B35\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'20\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EUser%3C/text%3E%3C/svg%3E'">
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Mike Chen</div>
+                            <div class="author-role">Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Outstanding quality and service. The vegetarian pizza is absolutely amazing!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://i.pravatar.cc/150?img=3" alt="Emily Davis" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'150\' height=\'150\'%3E%3Ccircle cx=\'75\' cy=\'75\' r=\'75\' fill=\'%23FF6B35\'/%3E%3Ctext x=\'50%25\' y=\'50%25\' font-size=\'20\' fill=\'white\' text-anchor=\'middle\' dominant-baseline=\'middle\'%3EUser%3C/text%3E%3C/svg%3E'">
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Emily Davis</div>
+                            <div class="author-role">Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Order?</h2>
+                <p class="cta-subtitle">Get your favorite pizza delivered in 30 minutes or less</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large">Order Now</button>
+                    <button class="btn-secondary btn-large">Download App</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#FF6B35"/>
+                            <path d="M20 8C15 8 11 12 11 17C11 22 15 26 20 26C25 26 29 22 29 17C29 12 25 8 20 8Z" fill="white"/>
+                            <circle cx="16" cy="15" r="1.5" fill="#FF6B35"/>
+                            <circle cx="20" cy="14" r="1.5" fill="#FF6B35"/>
+                            <circle cx="24" cy="15" r="1.5" fill="#FF6B35"/>
+                            <circle cx="18" cy="18" r="1.5" fill="#FF6B35"/>
+                            <circle cx="22" cy="18" r="1.5" fill="#FF6B35"/>
+                        </svg>
+                        <span class="logo-text">PizzaApp</span>
+                    </div>
+                    <p class="footer-description">Delicious pizza delivered to your door. Order now and taste the difference!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.057-1.267-.07-1.646-.07-4.859 0-3.204.015-3.586.07-4.859.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.057 1.65-.07 4.859-.07zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <ul class="footer-links">
+                        <li>123 Pizza Street</li>
+                        <li>New York, NY 10001</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Email: info@pizzaapp.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Hours</h3>
+                    <ul class="footer-links">
+                        <li>Mon - Thu: 11am - 11pm</li>
+                        <li>Fri - Sat: 11am - 12am</li>
+                        <li>Sunday: 12pm - 10pm</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PizzaApp. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
